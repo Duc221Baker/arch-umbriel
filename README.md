@@ -1,13 +1,13 @@
 ## Install arch
 **Connect internet first**  
 **Install**  
-curl -fLO https://raw.githubusercontent.com/Duc221Baker/arch/refs/heads/main/arch-install.sh  
+curl -fLO https://raw.githubusercontent.com/Duc221Baker/arch-umbriel/refs/heads/main/arch-install.sh  
 bash arch-install.sh  
 arch-chroot /mnt  
 **Set root password**  
 passwd  
 **Block nvidia**  
-curl -fLO https://raw.githubusercontent.com/Duc221Baker/arch/refs/heads/main/root-block-nvidia.sh  
+curl -fLO https://raw.githubusercontent.com/Duc221Baker/arch-umbriel/refs/heads/main/root-block-nvidia.sh  
 bash root-block-nvidia.sh  
 rm root-block-nvidia.sh  
 exit  
@@ -27,7 +27,7 @@ sudo EDITOR=nano visudo
 **Logout and login with regular user**  
 ## Configure system
 sudo pacman -Syu  
-git clone https://github.com/Duc221Baker/arch  
+git clone https://github.com/Duc221Baker/arch-umbriel  
 git clone https://github.com/Duc221Baker/umbriel-config  
 chmod +x ~/arch/*.sh  
 cd arch  
