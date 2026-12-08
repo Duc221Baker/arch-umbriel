@@ -29,8 +29,8 @@ sudo EDITOR=nano visudo
 sudo pacman -Syu  
 git clone https://github.com/Duc221Baker/arch-umbriel  
 git clone https://github.com/Duc221Baker/umbriel-config  
-chmod +x ~/arch/*.sh  
-cd arch  
+chmod +x ~/arch-umbriel/*.sh  
+cd arch-umbriel  
 ./install-yay.sh  
 ./intel-gpu.sh  
 ./disable-hibernate.sh  
@@ -38,23 +38,23 @@ cd arch
 ./zram.sh  
 sudo reboot  
 ## Install & Configure Noctalia Greeter Umbriel Fonts Audio
-cd ~/arch  
+cd ~/arch-umbriel  
 ./install-noctalia-umbriel-greeter.sh  
 cp ~/umbriel-config/* ~/.config/umbriel/  
 ./setup-pipewire-audio.sh  
 ./install-fonts.sh  
 sudo reboot  
 ## Gnome-keyring
-cd ~/arch  
+cd ~/arch-umbriel  
 ./install-gnome-keyring.sh  
 sudo reboot  
 ## Install & Configure apps
-cd ~/arch  
+cd ~/arch-umbriel  
 ./xdg-portal.sh  
 ./install-cloud-flare-warp.sh  
 ./install-apps.sh  
 ./util.sh  
 sudo reboot  
 ## Install apps flatpak
-cd ~/arch  
+cd ~/arch-umbriel  
 ./install-apps-flatpak.sh  
