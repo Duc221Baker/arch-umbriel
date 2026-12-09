@@ -24,6 +24,4 @@ sudo systemctl enable greetd
 
 mkdir -p ~/.config/umbriel
 
-cp /usr/share/umbriel/config.toml ~/.config/umbriel/config.toml
-
 echo "Success. Configure umbriel and noctalia, then reboot system."
