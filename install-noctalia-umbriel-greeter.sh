@@ -2,9 +2,7 @@
 
 set -e
 
-sudo pacman -S --needed noctalia-greeter noctalia kitty
-
-yay -S umbriel-git
+sudo pacman -S --needed noctalia-greeter noctalia umbriel kitty
 
 # Configure greetd
 sudo mkdir -p /etc/greetd
