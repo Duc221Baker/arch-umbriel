@@ -32,21 +32,22 @@ git clone https://github.com/Duc221Baker/umbriel-config
 chmod +x ~/arch-umbriel/*.sh  
 cd arch-umbriel  
 ./install-yay.sh  
+./keyd.sh  
 ./intel-gpu.sh  
 ./disable-hibernate.sh  
 ./cache-ram.sh  
 ./zram.sh  
 sudo reboot  
-## Install & Configure Noctalia Greeter Umbriel Fonts Audio
-cd ~/arch-umbriel  
-./install-noctalia-umbriel-greeter.sh  
-cp ~/umbriel-config/* ~/.config/umbriel/  
-./setup-pipewire-audio.sh  
-./install-fonts.sh  
-sudo reboot  
 ## Gnome-keyring
 cd ~/arch-umbriel  
 ./install-gnome-keyring.sh  
+sudo reboot  
+## Install & Configure Noctalia Greeter Umbriel Fonts Audio
+cd ~/arch-umbriel  
+./install-noctalia-umbriel-greeter.sh  
+cp ~/umbriel-config/*.toml ~/.config/umbriel/  
+./setup-pipewire-audio.sh  
+./install-fonts.sh  
 sudo reboot  
 ## Install & Configure apps
 cd ~/arch-umbriel  
