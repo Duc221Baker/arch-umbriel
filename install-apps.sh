@@ -3,11 +3,10 @@
 set -e
 
 # File manager
-sudo pacman -S --needed ark 7zip unrar
-yay -S --needed luciole-git
+sudo pacman -S --needed dolphin ark 7zip unrar
 
 # Text Editor & Dev
-sudo pacman -S --needed kate
+sudo pacman -S --needed kate neovim
 yay -S --needed visual-studio-code-bin postman-bin
 
 # Docker
@@ -25,7 +24,7 @@ yay -S --needed ungoogled-chromium-bin
 yay -S --needed vesktop-bin
 
 # Telegram
-sudo pacman -S --needed telegram-desktop
+sudo pacman -S telegram-desktop
 
 # qBittorrent
 sudo pacman -S --needed qbittorrent
