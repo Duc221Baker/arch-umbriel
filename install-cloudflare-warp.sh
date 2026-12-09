@@ -4,8 +4,8 @@ set -e
 
 yay -S cloudflare-warp-bin
 
-sudo systemctl start warp-svc
+sudo systemctl enable warp-svc.service
 
-systemctl --user start warp-taskbar
+systemctl --user enable warp-taskbar
 
 echo "Success."
