@@ -43,8 +43,8 @@ cd ~/arch-umbriel
 ./install-noctalia-umbriel-greeter.sh  
 cp ~/umbriel-config/*.toml ~/.config/umbriel/  
 ./setup-pipewire-audio.sh  
-./install-fonts.sh  
 ./install-gnome-keyring.sh  
+./install-fonts.sh  
 sudo reboot  
 ## Install & Configure apps
 cd ~/arch-umbriel  
