@@ -38,16 +38,13 @@ cd arch-umbriel
 ./cache-ram.sh  
 ./zram.sh  
 sudo reboot  
-## Gnome-keyring
-cd ~/arch-umbriel  
-./install-gnome-keyring.sh  
-sudo reboot  
-## Install & Configure Noctalia Greeter Umbriel Fonts Audio
+## Install & Configure Noctalia Greeter Umbriel Fonts Audio Gnome-keyrings
 cd ~/arch-umbriel  
 ./install-noctalia-umbriel-greeter.sh  
 cp ~/umbriel-config/*.toml ~/.config/umbriel/  
 ./setup-pipewire-audio.sh  
 ./install-fonts.sh  
+./install-gnome-keyring.sh  
 sudo reboot  
 ## Install & Configure apps
 cd ~/arch-umbriel  
